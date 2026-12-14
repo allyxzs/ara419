@@ -1,0 +1,16 @@
+#!/bin/sh
+# Lançador do ARA 419 Adega: compila o código-fonte local e roda o binário,
+# preservando o código de saída (go run mascararia 1/2 como 1).
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+ARA419_ROOT="$ROOT"
+ARA419_CWD="$PWD"
+export ARA419_ROOT ARA419_CWD
+BIN=$(mktemp "${TMPDIR:-/tmp}/ara419.XXXXXX")
+trap 'rm -f "$BIN"' EXIT INT TERM
+(cd "$ROOT" && go build -o "$BIN" .)
+set +e
+"$BIN" "$@"
+CODIGO=$?
+set -e
+exit "$CODIGO"
