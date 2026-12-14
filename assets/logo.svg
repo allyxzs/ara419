@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Logo do ARA 419 Adega: garrafa deitada num nicho de tijolos">
+  <rect width="240" height="240" rx="18" fill="#2b1d16"/>
+  <g fill="#5d3423" stroke="#241811" stroke-width="3">
+    <rect x="8" y="10" width="68" height="30" rx="3"/><rect x="82" y="10" width="68" height="30" rx="3"/><rect x="156" y="10" width="68" height="30" rx="3"/>
+    <rect x="-24" y="46" width="68" height="30" rx="3"/><rect x="50" y="46" width="68" height="30" rx="3"/><rect x="124" y="46" width="68" height="30" rx="3"/><rect x="198" y="46" width="68" height="30" rx="3"/>
+    <rect x="8" y="196" width="68" height="30" rx="3"/><rect x="82" y="196" width="68" height="30" rx="3"/><rect x="156" y="196" width="68" height="30" rx="3"/>
+  </g>
+  <path d="M42 196 V118 a78 78 0 0 1 156 0 V196 Z" fill="#1d1109" stroke="#6b3d27" stroke-width="9"/>
+  <ellipse cx="120" cy="86" rx="62" ry="34" fill="#ffb048" opacity="0.14"/>
+  <g>
+    <rect x="52" y="126" width="13" height="18" rx="3" fill="#c9a15f" stroke="#7a5a2c" stroke-width="2"/>
+    <path d="M65 129 L98 121 V150 L65 142 Z" fill="#2e5d3a"/>
+    <rect x="96" y="112" width="96" height="48" rx="13" fill="#2e5d3a"/>
+    <rect x="96" y="112" width="96" height="15" rx="7" fill="#3d6b45"/>
+    <ellipse cx="126" cy="114" rx="30" ry="6" fill="#e8dcc4" opacity="0.75"/>
+    <ellipse cx="172" cy="113" rx="20" ry="5" fill="#e8dcc4" opacity="0.55"/>
+    <g transform="rotate(-1.5 144 136)">
+      <rect x="112" y="121" width="66" height="31" rx="2" fill="#f7efdb" stroke="#b3945c" stroke-width="2"/>
+      <text x="145" y="135" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#4a2f14">419</text>
+      <text x="145" y="148" text-anchor="middle" font-family="'Courier New', monospace" font-size="8.5" fill="#6b4a2f">SAFRA · CACHE</text>
+    </g>
+  </g>
+  <rect x="36" y="192" width="168" height="10" rx="3" fill="#57351b" stroke="#2e1a0c" stroke-width="2"/>
+</svg>
